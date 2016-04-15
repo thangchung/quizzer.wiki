@@ -4,6 +4,7 @@
 * [aspnetzero.com](aspnetzero.com)
 * [http://rosskevin.github.io/bootstrap-material-design/getting-started/introduction/](http://rosskevin.github.io/bootstrap-material-design/getting-started/introduction/)
 * [https://github.com/teropa/redux-voting-client](https://github.com/teropa/redux-voting-client)
+* [webpack 2.0 sample](https://github.com/ModusCreateOrg/budgeting-sample-app-webpack2)
 
 ### Links
 * [Full Redux tutorial ](http://teropa.info/blog/2015/09/10/full-stack-redux-tutorial.html)
