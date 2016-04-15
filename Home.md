@@ -7,6 +7,6 @@
 
 ### Links
 * [Full Redux tutorial ](http://teropa.info/blog/2015/09/10/full-stack-redux-tutorial.html)
+* [Redux best practices](https://medium.com/lexical-labs-engineering/redux-best-practices-64d59775802e#.hhghrp9lz)
 * [http://www.tutorialspoint.com/reactjs/index.htm](http://www.tutorialspoint.com/reactjs/index.htm)
 * [http://ui-patterns.com/patterns](http://ui-patterns.com/patterns)
-* [Redux best practices](https://medium.com/lexical-labs-engineering/redux-best-practices-64d59775802e#.hhghrp9lz)
