@@ -1,6 +1,7 @@
 # Referenced projects and links
 ### Projects
 * [https://github.com/bigardone/phoenix-trello](https://github.com/bigardone/phoenix-trello)
+* [quizzer](https://github.com/fbennett/quizzer) and [NodeJS-QuizGame](https://github.com/ElWexicano/NodeJS-QuizGame) - Some of idea for build the quizzer application.
 * [aspnetzero.com](aspnetzero.com)
 * [http://rosskevin.github.io/bootstrap-material-design/getting-started/introduction/](http://rosskevin.github.io/bootstrap-material-design/getting-started/introduction/)
 * [https://github.com/teropa/redux-voting-client](https://github.com/teropa/redux-voting-client)
